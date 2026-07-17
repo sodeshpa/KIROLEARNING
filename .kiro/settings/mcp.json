@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "microsoft-docs": {
+      "type": "http",
+      "url": "https://learn.microsoft.com/api/mcp",
+      "disabled": false,
+      "autoApprove": [],
+      "description": "Microsoft Learn documentation MCP server (public, no auth). Used for ASP.NET Core, EF Core, and FluentValidation reference lookups."
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "disabled": false,
+      "autoApprove": [],
+      "description": "Microsoft Playwright MCP server for browser automation/E2E smoke checks of the React cockpit UI."
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": ""
+      },
+      "disabled": true,
+      "autoApprove": [],
+      "description": "Official GitHub MCP server for PR/issue context. Disabled by default — set GITHUB_PERSONAL_ACCESS_TOKEN and enable when needed. Never commit a real token here; use an environment variable reference instead."
+    }
+  }
+}
